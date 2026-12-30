@@ -1,0 +1,18 @@
+{
+  "selected_id": "E2",
+  "selection_rule": "minimum validation loss",
+  "selection_frozen_at": "2026-09-21T15:00:58.719280+00:00",
+  "selected_config": {
+    "hidden": [
+      256
+    ],
+    "activation": "relu",
+    "dropout": 0.2,
+    "optimizer": "adam",
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "epochs": 15,
+    "id": "E2",
+    "label": "256 neurons"
+  }
+}

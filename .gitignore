@@ -1,0 +1,16 @@
+# Local Python environment and notebook caches
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+
+# Keras downloads, report previews and reference material
+/data/keras/
+/tmp/
+/inspection/
+
+# Local ZIP exports duplicate the files in results/
+/artifact_exports/

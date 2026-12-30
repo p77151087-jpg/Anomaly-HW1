@@ -1,0 +1,158 @@
+{
+  "train_samples": 55000,
+  "formula": "ceil(train_samples / batch_size) * epochs",
+  "records": [
+    {
+      "family": "MLP comparison",
+      "model": "E0",
+      "batch_size": 128,
+      "steps_per_epoch": 430,
+      "epoch_limit": 15,
+      "epochs_ran": 15,
+      "total_training_steps": 6450,
+      "checkpoint_epoch": 15,
+      "checkpoint_training_steps": 6450
+    },
+    {
+      "family": "MLP comparison",
+      "model": "E1",
+      "batch_size": 128,
+      "steps_per_epoch": 430,
+      "epoch_limit": 15,
+      "epochs_ran": 15,
+      "total_training_steps": 6450,
+      "checkpoint_epoch": 15,
+      "checkpoint_training_steps": 6450
+    },
+    {
+      "family": "MLP comparison",
+      "model": "E2",
+      "batch_size": 128,
+      "steps_per_epoch": 430,
+      "epoch_limit": 15,
+      "epochs_ran": 15,
+      "total_training_steps": 6450,
+      "checkpoint_epoch": 10,
+      "checkpoint_training_steps": 4300
+    },
+    {
+      "family": "MLP comparison",
+      "model": "E3",
+      "batch_size": 128,
+      "steps_per_epoch": 430,
+      "epoch_limit": 15,
+      "epochs_ran": 15,
+      "total_training_steps": 6450,
+      "checkpoint_epoch": 10,
+      "checkpoint_training_steps": 4300
+    },
+    {
+      "family": "MLP comparison",
+      "model": "E4",
+      "batch_size": 128,
+      "steps_per_epoch": 430,
+      "epoch_limit": 15,
+      "epochs_ran": 15,
+      "total_training_steps": 6450,
+      "checkpoint_epoch": 15,
+      "checkpoint_training_steps": 6450
+    },
+    {
+      "family": "MLP comparison",
+      "model": "E5",
+      "batch_size": 128,
+      "steps_per_epoch": 430,
+      "epoch_limit": 15,
+      "epochs_ran": 15,
+      "total_training_steps": 6450,
+      "checkpoint_epoch": 15,
+      "checkpoint_training_steps": 6450
+    },
+    {
+      "family": "MLP comparison",
+      "model": "E6",
+      "batch_size": 128,
+      "steps_per_epoch": 430,
+      "epoch_limit": 15,
+      "epochs_ran": 15,
+      "total_training_steps": 6450,
+      "checkpoint_epoch": 15,
+      "checkpoint_training_steps": 6450
+    },
+    {
+      "family": "MLP comparison",
+      "model": "E7",
+      "batch_size": 64,
+      "steps_per_epoch": 860,
+      "epoch_limit": 15,
+      "epochs_ran": 15,
+      "total_training_steps": 12900,
+      "checkpoint_epoch": 13,
+      "checkpoint_training_steps": 11180
+    },
+    {
+      "family": "MLP comparison",
+      "model": "E8",
+      "batch_size": 128,
+      "steps_per_epoch": 430,
+      "epoch_limit": 15,
+      "epochs_ran": 15,
+      "total_training_steps": 6450,
+      "checkpoint_epoch": 14,
+      "checkpoint_training_steps": 6020
+    },
+    {
+      "family": "MLP comparison",
+      "model": "E9",
+      "batch_size": 128,
+      "steps_per_epoch": 430,
+      "epoch_limit": 15,
+      "epochs_ran": 15,
+      "total_training_steps": 6450,
+      "checkpoint_epoch": 15,
+      "checkpoint_training_steps": 6450
+    },
+    {
+      "family": "CNN",
+      "model": "C0",
+      "batch_size": 128,
+      "steps_per_epoch": 430,
+      "epoch_limit": 20,
+      "epochs_ran": 20,
+      "total_training_steps": 8600,
+      "checkpoint_epoch": 20,
+      "checkpoint_training_steps": 8600
+    },
+    {
+      "family": "CNN",
+      "model": "C1",
+      "batch_size": 128,
+      "steps_per_epoch": 430,
+      "epoch_limit": 20,
+      "epochs_ran": 13,
+      "total_training_steps": 5590,
+      "checkpoint_epoch": 8,
+      "checkpoint_training_steps": 3440
+    }
+  ],
+  "e0_epoch_comparison": [
+    {
+      "epoch": 5,
+      "training_steps": 2150,
+      "validation_loss": 0.10609982907772064,
+      "validation_accuracy": 0.9679999947547913
+    },
+    {
+      "epoch": 10,
+      "training_steps": 4300,
+      "validation_loss": 0.08304758369922638,
+      "validation_accuracy": 0.9746000170707703
+    },
+    {
+      "epoch": 15,
+      "training_steps": 6450,
+      "validation_loss": 0.07936754077672958,
+      "validation_accuracy": 0.9764000177383423
+    }
+  ]
+}
